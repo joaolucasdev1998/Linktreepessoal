@@ -21,7 +21,4 @@ https://joaolucasdev1998.github.io/Linktreepessoal/
 
 ## Como rodar
 Abra o `index.html` no navegador, ou use o Live Server no VS Code.
-# Linktree Pessoal
-
-Página pessoal de links, estilo Linktree, feita com HTML e CSS, publicada no GitHub Pages.
-`preview-controle-financeiro.png`
+![Linktree Pessoal](preview-linktree.png)
